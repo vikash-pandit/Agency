@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Scale - Creative Digital Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Click Scale</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#scheduler" class="nav-link">Book a Call</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Creative Digital</span>
+                    <span class="title-line gradient-text">Agency</span>
+                </h1>
+                <p class="hero-subtitle">
+                    We help brands grow with <strong>Video Editing</strong>, 
+                    <strong>Website Development</strong>, and <strong>Designing</strong> services.
+                </p>
+                <button class="cta-button" id="cta-button">
+                    Get Started
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="cta-button secondary-cta" id="book-call-hero">
+                    Book a Call
+                    <i class="fas fa-calendar-alt"></i>
+                </button>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fas fa-video"></i>
+                    <span>Video</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-code"></i>
+                    <span>Code</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-palette"></i>
+                    <span>Design</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">We specialize in creating digital experiences that drive results</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="video">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Video Editing</h3>
+                    <p class="service-description">
+                        Professional video editing services that captivate audiences and tell your brand's story with cinematic quality.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature">Motion Graphics</span>
+                        <span class="feature">Color Grading</span>
+                        <span class="feature">Sound Design</span>
+                    </div>
+                </div>
+                <div class="service-card" data-service="web">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Website Development</h3>
+                    <p class="service-description">
+                        Custom websites and applications built with modern technologies to deliver exceptional user experiences.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature">Responsive Design</span>
+                        <span class="feature">Fast Performance</span>
+                        <span class="feature">SEO Optimized</span>
+                    </div>
+                </div>
+                <div class="service-card" data-service="design">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="service-title">Designing</h3>
+                    <p class="service-description">
+                        Creative design solutions from brand identity to digital interfaces that make lasting impressions.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature">Brand Identity</span>
+                        <span class="feature">UI/UX Design</span>
+                        <span class="feature">Print Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Click Scale</h2>
+                    <p class="about-description">
+                        We are a passionate team of creators, developers, and strategists dedicated to helping brands 
+                        scale their digital presence. With years of experience in video production, web development, 
+                        and design, we bring your vision to life with precision and creativity.
+                    </p>
+                    <p class="about-description">
+                        Our mission is to bridge the gap between innovative ideas and exceptional digital experiences. 
+                        Every project is an opportunity to push boundaries and deliver results that exceed expectations.
+                    </p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-container">
+                        <div class="visual-shape shape-1"></div>
+                        <div class="visual-shape shape-2"></div>
+                        <div class="visual-shape shape-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Portfolio</h2>
+                <p class="section-subtitle">Explore our latest projects and creative solutions</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Video Project">
+                        <div class="portfolio-overlay">
+                            <h4>Brand Video Campaign</h4>
+                            <p>Creative video production for lifestyle brand</p>
+                            <span class="portfolio-category">Video Editing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Web Project">
+                        <div class="portfolio-overlay">
+                            <h4>E-commerce Platform</h4>
+                            <p>Modern online store with seamless UX</p>
+                            <span class="portfolio-category">Web Development</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Design Project">
+                        <div class="portfolio-overlay">
+                            <h4>Brand Identity</h4>
+                            <p>Complete brand redesign and guidelines</p>
+                            <span class="portfolio-category">Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Portfolio Project">
+                        <div class="portfolio-overlay">
+                            <h4>Portfolio Website</h4>
+                            <p>Minimalist portfolio for creative professional</p>
+                            <span class="portfolio-category">Web Development</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Video Project">
+                        <div class="portfolio-overlay">
+                            <h4>Product Demo</h4>
+                            <p>Engaging product showcase video</p>
+                            <span class="portfolio-category">Video Editing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/196659/pexels-photo-196659.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Design Project">
+                        <div class="portfolio-overlay">
+                            <h4>Mobile App UI</h4>
+                            <p>Intuitive interface design for fintech app</p>
+                            <span class="portfolio-category">Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule a Call Section -->
+    <section id="scheduler" class="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Book a Call with Click Scale</h2>
+                <p class="section-subtitle">Schedule a free 30-minute consultation with our team.</p>
+            </div>
+            <div class="schedule-container">
+                <div class="calendly-wrapper">
+                    <div class="calendly-inline-widget" data-url="https://calendly.com/unkownu891/30min" style="min-width:320px;height:700px;"></div>
+                    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+                </div>
+                <p class="schedule-contact">
+                    Prefer direct contact? Email us at <a href="mailto:hello@clickscale.com">hello@clickscale.com</a>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="section-subtitle">Ready to take your brand to the next level? Choose how you'd like to connect with us.</p>
+            </div>
+            
+            <!-- Alternative Contact Methods -->
+            <div class="contact-methods">
+                <div class="contact-method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="method-title">Call Directly</h3>
+                    <p class="method-description">Speak with our team right away</p>
+                    <a href="tel:+15551234567" class="method-link">+1 (555) 123-4567</a>
+                </div>
+                <div class="contact-method-card">
+                    <div class="method-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="method-title">WhatsApp</h3>
+                    <p class="method-description">Quick chat on your favorite app</p>
+                    <a href="https://wa.me/15551234567?text=Hi%20Click%20Scale!%20I'm%20interested%20in%20your%20services." target="_blank" class="method-link">Start Chat</a>
+                </div>
+                <div class="contact-method-card">
+                    <div class="method-icon calendar">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 class="method-title">Schedule Consultation</h3>
+                    <p class="method-description">Book a free strategy call</p>
+                    <a href="#scheduler" class="method-link">Book Now</a>
+                </div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-form-title">Send Us a Message</h3>
+                    <p class="contact-description">
+                        Prefer to send a detailed message? Fill out the form below and we'll get back to you within 24 hours.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@clickscale.agency</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New York, NY</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        Send Message
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+            
+            <!-- Primary CTA -->
+            <div class="contact-cta">
+                <button class="primary-cta-button">
+                    Start Your Project
+                    <i class="fas fa-rocket"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">Click Scale</span>
+                    <p>Scaling brands through creative digital solutions.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#about">About</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Click Scale. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile Book Call Button -->
+    <div class="floating-mobile-btn" id="floating-book-btn">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Book Call</span>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
